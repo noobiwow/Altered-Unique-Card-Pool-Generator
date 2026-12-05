@@ -1,0 +1,984 @@
+{
+  "id" : "20261119-213350-e0da",
+  "title" : "Generated pool 19/11/2026 review – 19/11/2026",
+  "poolName" : "Generated pool 19/11/2026",
+  "notes" : "",
+  "createdAt" : "2026-11-19T20:33:50.805410Z",
+  "poolSize" : 30000,
+  "summary" : {
+    "flagged" : 20,
+    "cleared" : 0,
+    "rejected" : 0,
+    "bySeverity" : {
+      "HIGH" : 20,
+      "MEDIUM" : 0,
+      "LOW" : 0
+    },
+    "byFaction" : {
+      "AX" : 8,
+      "MU" : 12
+    }
+  },
+  "cards" : [ {
+    "reference" : "ALT_EOLE_B_AX_112_U_68",
+    "name" : "Frankenstein's Creature",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Roots of Corruption",
+    "cardType" : "Character",
+    "handCost" : "4",
+    "reserveCost" : "4",
+    "mainEffect" : "{R} []Target Permanent you control activates its {j} abilities.  When a card goes from your deck or hand to Reserve — []Target Character in play or in Reserve gains 2 boosts.",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "{R}",
+      "condition" : null,
+      "effect" : "[]Target Permanent you control activates its {j} abilities.",
+      "triggerId" : 1,
+      "effectId" : 679
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When a card goes from your deck or hand to Reserve —",
+      "condition" : null,
+      "effect" : "[]Target Character in play or in Reserve gains 2 boosts.",
+      "triggerId" : 250,
+      "effectId" : 489
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When a card goes from your deck or hand to Reserve — []Target Character in play or in Reserve gains 2 boosts.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a card goes from your deck or hand to Reserve —",
+        "condition" : null,
+        "effect" : "[]Target Character in play or in Reserve gains 2 boosts.",
+        "triggerId" : 250,
+        "effectId" : 489
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_EOLE_B_AX_112_U_2571",
+    "name" : "Frankenstein's Creature",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Roots of Corruption",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "3",
+    "mainEffect" : "{R} []Target Permanent you control activates its {j} abilities.  When you put a card from your hand in Reserve — []Target Character in play or in Reserve gains 2 boosts.",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "{R}",
+      "condition" : null,
+      "effect" : "[]Target Permanent you control activates its {j} abilities.",
+      "triggerId" : 1,
+      "effectId" : 679
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When you put a card from your hand in Reserve —",
+      "condition" : null,
+      "effect" : "[]Target Character in play or in Reserve gains 2 boosts.",
+      "triggerId" : 804,
+      "effectId" : 489
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When you put a card from your hand in Reserve — []Target Character in play or in Reserve gains 2 boosts.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When you put a card from your hand in Reserve —",
+        "condition" : null,
+        "effect" : "[]Target Character in play or in Reserve gains 2 boosts.",
+        "triggerId" : 804,
+        "effectId" : 489
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_EOLE_B_YZ_111_U_568",
+    "name" : "Grumpy Imp",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Roots of Corruption",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "3",
+    "mainEffect" : "When you put a card from your hand in Reserve — []Target Character in play or in Reserve gains 2 boosts.  {J} If there are two or more cards in your Landmarks: Create an [Aerolith] token in target player's Landmarks.",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "When you put a card from your hand in Reserve —",
+      "condition" : null,
+      "effect" : "[]Target Character in play or in Reserve gains 2 boosts.",
+      "triggerId" : 804,
+      "effectId" : 489
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "{J}",
+      "condition" : "If there are two or more cards in your Landmarks:",
+      "effect" : "Create an [Aerolith] token in target player's Landmarks.",
+      "triggerId" : 24,
+      "conditionId" : 176,
+      "effectId" : 561
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When you put a card from your hand in Reserve — []Target Character in play or in Reserve gains 2 boosts.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When you put a card from your hand in Reserve —",
+        "condition" : null,
+        "effect" : "[]Target Character in play or in Reserve gains 2 boosts.",
+        "triggerId" : 804,
+        "effectId" : 489
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_EOLE_B_YZ_111_U_1562",
+    "name" : "Grumpy Imp",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Roots of Corruption",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "3",
+    "mainEffect" : "When you put a card from your hand in Reserve — []Target Character in play or in Reserve gains 2 boosts.  When you pass — If you control two or more Permanents: Draw a card.",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "When you put a card from your hand in Reserve —",
+      "condition" : null,
+      "effect" : "[]Target Character in play or in Reserve gains 2 boosts.",
+      "triggerId" : 804,
+      "effectId" : 489
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When you pass —",
+      "condition" : "If you control two or more Permanents:",
+      "effect" : "Draw a card.",
+      "triggerId" : 794,
+      "conditionId" : 403,
+      "effectId" : 90
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When you put a card from your hand in Reserve — []Target Character in play or in Reserve gains 2 boosts.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When you put a card from your hand in Reserve —",
+        "condition" : null,
+        "effect" : "[]Target Character in play or in Reserve gains 2 boosts.",
+        "triggerId" : 804,
+        "effectId" : 489
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_EOLE_B_AX_113_U_5150",
+    "name" : "Master Lapidary",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Roots of Corruption",
+    "cardType" : "Character",
+    "handCost" : "4",
+    "reserveCost" : "3",
+    "mainEffect" : "{J} You may sacrifice a Permanent. If you do: [Resupply].  When a card goes from your deck or hand to Reserve — []Target Character in play or in Reserve gains 2 boosts.",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "{J}",
+      "condition" : "You may sacrifice a Permanent. If you do:",
+      "effect" : "[Resupply].",
+      "triggerId" : 24,
+      "conditionId" : 175,
+      "effectId" : 51
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When a card goes from your deck or hand to Reserve —",
+      "condition" : null,
+      "effect" : "[]Target Character in play or in Reserve gains 2 boosts.",
+      "triggerId" : 250,
+      "effectId" : 489
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When a card goes from your deck or hand to Reserve — []Target Character in play or in Reserve gains 2 boosts.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a card goes from your deck or hand to Reserve —",
+        "condition" : null,
+        "effect" : "[]Target Character in play or in Reserve gains 2 boosts.",
+        "triggerId" : 250,
+        "effectId" : 489
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_EOLE_B_AX_122_U_2303",
+    "name" : "Reka Welder",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Roots of Corruption",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "3",
+    "mainEffect" : "[][]You play Permanents for {1} less, down to a minimum of {1}.  {R} []Draw a card, then put a card from your hand in Reserve.  When a card goes from your deck or hand to Reserve — []Target Character in play or in Reserve gains 2 boosts.",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "[]",
+      "condition" : null,
+      "effect" : "[]You play Permanents for {1} less, down to a minimum of {1}.",
+      "triggerId" : 23,
+      "effectId" : 856
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "{R}",
+      "condition" : null,
+      "effect" : "[]Draw a card, then put a card from your hand in Reserve.",
+      "triggerId" : 1,
+      "effectId" : 701
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When a card goes from your deck or hand to Reserve —",
+      "condition" : null,
+      "effect" : "[]Target Character in play or in Reserve gains 2 boosts.",
+      "triggerId" : 250,
+      "effectId" : 489
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When a card goes from your deck or hand to Reserve — []Target Character in play or in Reserve gains 2 boosts.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a card goes from your deck or hand to Reserve —",
+        "condition" : null,
+        "effect" : "[]Target Character in play or in Reserve gains 2 boosts.",
+        "triggerId" : 250,
+        "effectId" : 489
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_DUSTER_B_AX_90_U_10730",
+    "name" : "Thomas Edison",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Seeds of Unity",
+    "cardType" : "Character",
+    "handCost" : "4",
+    "reserveCost" : "4",
+    "mainEffect" : "{J} You may exhaust a Character in your Reserve. If you do: I activate its {r} abilities as if they were mine.  When a card goes from your deck or hand to Reserve — []Target Character in play or in Reserve gains 2 boosts.",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "{J}",
+      "condition" : "You may exhaust a Character in your Reserve. If you do:",
+      "effect" : "I activate its {r} abilities as if they were mine.",
+      "triggerId" : 24,
+      "conditionId" : 771,
+      "effectId" : 705
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When a card goes from your deck or hand to Reserve —",
+      "condition" : null,
+      "effect" : "[]Target Character in play or in Reserve gains 2 boosts.",
+      "triggerId" : 250,
+      "effectId" : 489
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When a card goes from your deck or hand to Reserve — []Target Character in play or in Reserve gains 2 boosts.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a card goes from your deck or hand to Reserve —",
+        "condition" : null,
+        "effect" : "[]Target Character in play or in Reserve gains 2 boosts.",
+        "triggerId" : 250,
+        "effectId" : 489
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_ALIZE_B_AX_35_U_19382",
+    "name" : "Vaike, Energy Pioneer",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Trial by Frost",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "2",
+    "mainEffect" : "[][]You may play exhausted cards from your Reserve.  When a card goes from your deck or hand to Reserve — []Create a [Brassbug 2/2/2] Robot token in target Expedition.",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "[]",
+      "condition" : null,
+      "effect" : "[]You may play exhausted cards from your Reserve.",
+      "triggerId" : 23,
+      "effectId" : 346
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When a card goes from your deck or hand to Reserve —",
+      "condition" : null,
+      "effect" : "[]Create a [Brassbug 2/2/2] Robot token in target Expedition.",
+      "triggerId" : 250,
+      "effectId" : 118
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When a card goes from your deck or hand to Reserve — []Create a [Brassbug 2/2/2] Robot token in target Expedition.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a card goes from your deck or hand to Reserve —",
+        "condition" : null,
+        "effect" : "[]Create a [Brassbug 2/2/2] Robot token in target Expedition.",
+        "triggerId" : 250,
+        "effectId" : 118
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_CORE_B_MU_17_U_978",
+    "name" : "Aja",
+    "factionCode" : "MU",
+    "factionName" : "Muna",
+    "setName" : "Beyond the Gates",
+    "cardType" : "Character",
+    "handCost" : "5",
+    "reserveCost" : "3",
+    "mainEffect" : "{H} []Each player puts the top card of their deck in their Mana zone (as an exhausted Mana Orb).  When a Character you control gains 1 or more boosts — []You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "{H}",
+      "condition" : null,
+      "effect" : "[]Each player puts the top card of their deck in their Mana zone (as an exhausted Mana Orb).",
+      "triggerId" : 22,
+      "effectId" : 40
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When a Character you control gains 1 or more boosts —",
+      "condition" : null,
+      "effect" : "[]You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "triggerId" : 13,
+      "effectId" : 94
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-b4f67833",
+      "label" : "Perma Anchored",
+      "severity" : "HIGH",
+      "category" : "Imported",
+      "reason" : null,
+      "matchedText" : "When a Character you control gains 1 or more boosts — []You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a Character you control gains 1 or more boosts —",
+        "condition" : null,
+        "effect" : "[]You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+        "triggerId" : 13,
+        "effectId" : 94
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_COREKS_B_MU_16_U_3082",
+    "name" : "Aloe Vera",
+    "factionCode" : "MU",
+    "factionName" : "Muna",
+    "setName" : "Beyond the Gates - KS Edition",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "2",
+    "mainEffect" : "At Noon — []Draw a card.  When a Character you control gains 1 or more boosts — You may discard a card from your Reserve. If you do: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+    "echoEffect" : "{D} : []You may target a Character, it gains [Fleeting].",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "At Noon —",
+      "condition" : null,
+      "effect" : "[]Draw a card.",
+      "triggerId" : 20,
+      "effectId" : 90
+    }, {
+      "slot" : "ECHO",
+      "trigger" : "{D} :",
+      "condition" : null,
+      "effect" : "[]You may target a Character, it gains [Fleeting].",
+      "triggerId" : 192,
+      "effectId" : 70
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When a Character you control gains 1 or more boosts —",
+      "condition" : "You may discard a card from your Reserve. If you do:",
+      "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "triggerId" : 13,
+      "conditionId" : 187,
+      "effectId" : 94
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-b4f67833",
+      "label" : "Perma Anchored",
+      "severity" : "HIGH",
+      "category" : "Imported",
+      "reason" : null,
+      "matchedText" : "When a Character you control gains 1 or more boosts — You may discard a card from your Reserve. If you do: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a Character you control gains 1 or more boosts —",
+        "condition" : "You may discard a card from your Reserve. If you do:",
+        "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+        "triggerId" : 13,
+        "conditionId" : 187,
+        "effectId" : 94
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_CORE_B_AX_15_U_8144",
+    "name" : "Axiom Scrambler",
+    "factionCode" : "MU",
+    "factionName" : "Muna",
+    "setName" : "Beyond the Gates",
+    "cardType" : "Character",
+    "handCost" : "4",
+    "reserveCost" : "3",
+    "mainEffect" : "When one of your Expeditions moves forward due to {V} — If I have 2 or more boosts: [Sabotage].  When another Character joins your Expeditions — []You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "When one of your Expeditions moves forward due to {V} —",
+      "condition" : "If I have 2 or more boosts:",
+      "effect" : "[Sabotage].",
+      "triggerId" : 4,
+      "conditionId" : 183,
+      "effectId" : 80
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When another Character joins your Expeditions —",
+      "condition" : null,
+      "effect" : "[]You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "triggerId" : 21,
+      "effectId" : 94
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-b4f67833",
+      "label" : "Perma Anchored",
+      "severity" : "HIGH",
+      "category" : "Imported",
+      "reason" : null,
+      "matchedText" : "When another Character joins your Expeditions — []You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When another Character joins your Expeditions —",
+        "condition" : null,
+        "effect" : "[]You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+        "triggerId" : 21,
+        "effectId" : 94
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_CORE_B_BR_11_U_4797",
+    "name" : "Chiron",
+    "factionCode" : "MU",
+    "factionName" : "Muna",
+    "setName" : "Beyond the Gates",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "2",
+    "mainEffect" : "{J} If you control two or more [Boosted] Characters: Target Character gains 1 boost.  When another Character joins your Expeditions — You may discard a card from your Reserve. If you do: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+    "echoEffect" : "{D} : []The next Character you play this turn gains 1 boost.",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "{J}",
+      "condition" : "If you control two or more [Boosted] Characters:",
+      "effect" : "Target Character gains 1 boost.",
+      "triggerId" : 24,
+      "conditionId" : 169,
+      "effectId" : 77
+    }, {
+      "slot" : "ECHO",
+      "trigger" : "{D} :",
+      "condition" : null,
+      "effect" : "[]The next Character you play this turn gains 1 boost.",
+      "triggerId" : 192,
+      "effectId" : 234
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When another Character joins your Expeditions —",
+      "condition" : "You may discard a card from your Reserve. If you do:",
+      "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "triggerId" : 21,
+      "conditionId" : 187,
+      "effectId" : 94
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-b4f67833",
+      "label" : "Perma Anchored",
+      "severity" : "HIGH",
+      "category" : "Imported",
+      "reason" : null,
+      "matchedText" : "When another Character joins your Expeditions — You may discard a card from your Reserve. If you do: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When another Character joins your Expeditions —",
+        "condition" : "You may discard a card from your Reserve. If you do:",
+        "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+        "triggerId" : 21,
+        "conditionId" : 187,
+        "effectId" : 94
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_COREKS_B_BR_05_U_3640",
+    "name" : "Issun-bōshi",
+    "factionCode" : "MU",
+    "factionName" : "Muna",
+    "setName" : "Beyond the Gates - KS Edition",
+    "cardType" : "Character",
+    "handCost" : "2",
+    "reserveCost" : "2",
+    "mainEffect" : "When a Character you control gains 1 or more boosts — You may discard a card from your Reserve. If you do: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+    "echoEffect" : "{D} : []The next Character you play this turn gains 1 boost.",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "When a Character you control gains 1 or more boosts —",
+      "condition" : "You may discard a card from your Reserve. If you do:",
+      "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "triggerId" : 13,
+      "conditionId" : 187,
+      "effectId" : 94
+    }, {
+      "slot" : "ECHO",
+      "trigger" : "{D} :",
+      "condition" : null,
+      "effect" : "[]The next Character you play this turn gains 1 boost.",
+      "triggerId" : 192,
+      "effectId" : 234
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-b4f67833",
+      "label" : "Perma Anchored",
+      "severity" : "HIGH",
+      "category" : "Imported",
+      "reason" : null,
+      "matchedText" : "When a Character you control gains 1 or more boosts — You may discard a card from your Reserve. If you do: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a Character you control gains 1 or more boosts —",
+        "condition" : "You may discard a card from your Reserve. If you do:",
+        "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+        "triggerId" : 13,
+        "conditionId" : 187,
+        "effectId" : 94
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_CORE_B_LY_05_U_4541",
+    "name" : "Lyra Thespian",
+    "factionCode" : "MU",
+    "factionName" : "Muna",
+    "setName" : "Beyond the Gates",
+    "cardType" : "Character",
+    "handCost" : "2",
+    "reserveCost" : "1",
+    "mainEffect" : "When a Character you control gains 1 or more boosts — If you control two or more [Boosted] Characters: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+    "echoEffect" : "{D} : []You may put a card from your hand in Reserve.",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "When a Character you control gains 1 or more boosts —",
+      "condition" : "If you control two or more [Boosted] Characters:",
+      "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "triggerId" : 13,
+      "conditionId" : 169,
+      "effectId" : 94
+    }, {
+      "slot" : "ECHO",
+      "trigger" : "{D} :",
+      "condition" : null,
+      "effect" : "[]You may put a card from your hand in Reserve.",
+      "triggerId" : 192,
+      "effectId" : 41
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-b4f67833",
+      "label" : "Perma Anchored",
+      "severity" : "HIGH",
+      "category" : "Imported",
+      "reason" : null,
+      "matchedText" : "When a Character you control gains 1 or more boosts — If you control two or more [Boosted] Characters: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a Character you control gains 1 or more boosts —",
+        "condition" : "If you control two or more [Boosted] Characters:",
+        "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+        "triggerId" : 13,
+        "conditionId" : 169,
+        "effectId" : 94
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_CORE_B_LY_05_U_5632",
+    "name" : "Lyra Thespian",
+    "factionCode" : "MU",
+    "factionName" : "Muna",
+    "setName" : "Beyond the Gates",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "2",
+    "mainEffect" : "When a Character you control gains 1 or more boosts — If you control two or more [Boosted] Characters: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].  {J} []Target Character gains 1 boost.",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "When a Character you control gains 1 or more boosts —",
+      "condition" : "If you control two or more [Boosted] Characters:",
+      "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "triggerId" : 13,
+      "conditionId" : 169,
+      "effectId" : 94
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "{J}",
+      "condition" : null,
+      "effect" : "[]Target Character gains 1 boost.",
+      "triggerId" : 24,
+      "effectId" : 77
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-b4f67833",
+      "label" : "Perma Anchored",
+      "severity" : "HIGH",
+      "category" : "Imported",
+      "reason" : null,
+      "matchedText" : "When a Character you control gains 1 or more boosts — If you control two or more [Boosted] Characters: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a Character you control gains 1 or more boosts —",
+        "condition" : "If you control two or more [Boosted] Characters:",
+        "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+        "triggerId" : 13,
+        "conditionId" : 169,
+        "effectId" : 94
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_COREKS_B_MU_07_U_4562",
+    "name" : "Mowgli",
+    "factionCode" : "MU",
+    "factionName" : "Muna",
+    "setName" : "Beyond the Gates - KS Edition",
+    "cardType" : "Character",
+    "handCost" : "2",
+    "reserveCost" : "2",
+    "mainEffect" : "When another Character joins your Expeditions — You may pay {1}. If you do: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "When another Character joins your Expeditions —",
+      "condition" : "You may pay {1}. If you do:",
+      "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "triggerId" : 21,
+      "conditionId" : 186,
+      "effectId" : 94
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-b4f67833",
+      "label" : "Perma Anchored",
+      "severity" : "HIGH",
+      "category" : "Imported",
+      "reason" : null,
+      "matchedText" : "When another Character joins your Expeditions — You may pay {1}. If you do: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When another Character joins your Expeditions —",
+        "condition" : "You may pay {1}. If you do:",
+        "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+        "triggerId" : 21,
+        "conditionId" : 186,
+        "effectId" : 94
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_COREKS_B_MU_04_U_3197",
+    "name" : "Muna Caregiver",
+    "factionCode" : "MU",
+    "factionName" : "Muna",
+    "setName" : "Beyond the Gates - KS Edition",
+    "cardType" : "Character",
+    "handCost" : "2",
+    "reserveCost" : "2",
+    "mainEffect" : "When another Character joins your Expeditions — If there's a card in your Landmarks: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+    "echoEffect" : "{D} : []You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "When another Character joins your Expeditions —",
+      "condition" : "If there's a card in your Landmarks:",
+      "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "triggerId" : 21,
+      "conditionId" : 189,
+      "effectId" : 94
+    }, {
+      "slot" : "ECHO",
+      "trigger" : "{D} :",
+      "condition" : null,
+      "effect" : "[]You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "triggerId" : 192,
+      "effectId" : 94
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-b4f67833",
+      "label" : "Perma Anchored",
+      "severity" : "HIGH",
+      "category" : "Imported",
+      "reason" : null,
+      "matchedText" : "When another Character joins your Expeditions — If there's a card in your Landmarks: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When another Character joins your Expeditions —",
+        "condition" : "If there's a card in your Landmarks:",
+        "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+        "triggerId" : 21,
+        "conditionId" : 189,
+        "effectId" : 94
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_COREKS_B_MU_23_U_3218",
+    "name" : "Muna Merchant",
+    "factionCode" : "MU",
+    "factionName" : "Muna",
+    "setName" : "Beyond the Gates - KS Edition",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "3",
+    "mainEffect" : "{J} If there's a card in your Landmarks: [Resupply].  When another Character joins your Expeditions — []You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "{J}",
+      "condition" : "If there's a card in your Landmarks:",
+      "effect" : "[Resupply].",
+      "triggerId" : 24,
+      "conditionId" : 189,
+      "effectId" : 51
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When another Character joins your Expeditions —",
+      "condition" : null,
+      "effect" : "[]You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "triggerId" : 21,
+      "effectId" : 94
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-b4f67833",
+      "label" : "Perma Anchored",
+      "severity" : "HIGH",
+      "category" : "Imported",
+      "reason" : null,
+      "matchedText" : "When another Character joins your Expeditions — []You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When another Character joins your Expeditions —",
+        "condition" : null,
+        "effect" : "[]You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+        "triggerId" : 21,
+        "effectId" : 94
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_CORE_B_BR_18_U_6571",
+    "name" : "Sun Wukong",
+    "factionCode" : "MU",
+    "factionName" : "Muna",
+    "setName" : "Beyond the Gates",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "4",
+    "mainEffect" : "{R} You may discard a card from your Reserve. If you do: I gain 3 boosts.  When another Character joins your Expeditions — You may discard a card from your Reserve. If you do: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "{R}",
+      "condition" : "You may discard a card from your Reserve. If you do:",
+      "effect" : "I gain 3 boosts.",
+      "triggerId" : 1,
+      "conditionId" : 187,
+      "effectId" : 134
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When another Character joins your Expeditions —",
+      "condition" : "You may discard a card from your Reserve. If you do:",
+      "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "triggerId" : 21,
+      "conditionId" : 187,
+      "effectId" : 94
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-b4f67833",
+      "label" : "Perma Anchored",
+      "severity" : "HIGH",
+      "category" : "Imported",
+      "reason" : null,
+      "matchedText" : "When another Character joins your Expeditions — You may discard a card from your Reserve. If you do: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When another Character joins your Expeditions —",
+        "condition" : "You may discard a card from your Reserve. If you do:",
+        "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+        "triggerId" : 21,
+        "conditionId" : 187,
+        "effectId" : 94
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_COREKS_B_MU_10_U_3016",
+    "name" : "Yong-Su, Verdant Weaver",
+    "factionCode" : "MU",
+    "factionName" : "Muna",
+    "setName" : "Beyond the Gates - KS Edition",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "2",
+    "mainEffect" : "When a Character you control gains 1 or more boosts — If you control two or more Plants other than me: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+    "echoEffect" : "{D} : []The next Character you play this turn gains 1 boost.",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "When a Character you control gains 1 or more boosts —",
+      "condition" : "If you control two or more Plants other than me:",
+      "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "triggerId" : 13,
+      "conditionId" : 166,
+      "effectId" : 94
+    }, {
+      "slot" : "ECHO",
+      "trigger" : "{D} :",
+      "condition" : null,
+      "effect" : "[]The next Character you play this turn gains 1 boost.",
+      "triggerId" : 192,
+      "effectId" : 234
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-b4f67833",
+      "label" : "Perma Anchored",
+      "severity" : "HIGH",
+      "category" : "Imported",
+      "reason" : null,
+      "matchedText" : "When a Character you control gains 1 or more boosts — If you control two or more Plants other than me: You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a Character you control gains 1 or more boosts —",
+        "condition" : "If you control two or more Plants other than me:",
+        "effect" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored].",
+        "triggerId" : 13,
+        "conditionId" : 166,
+        "effectId" : 94
+      }
+    } ],
+    "verdict" : null
+  } ],
+  "replacements" : [ ]
+}

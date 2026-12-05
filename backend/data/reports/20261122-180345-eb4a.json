@@ -1,0 +1,704 @@
+{
+  "id" : "20261122-180345-eb4a",
+  "title" : "Generated pool 20/11/2026 review – 22/11/2026",
+  "poolName" : "Generated pool 20/11/2026",
+  "notes" : "",
+  "createdAt" : "2026-11-22T17:03:45.514334Z",
+  "poolSize" : 30000,
+  "summary" : {
+    "flagged" : 13,
+    "cleared" : 0,
+    "rejected" : 0,
+    "bySeverity" : {
+      "HIGH" : 13,
+      "MEDIUM" : 0,
+      "LOW" : 0
+    },
+    "byFaction" : {
+      "AX" : 11,
+      "MU" : 2
+    }
+  },
+  "cards" : [ {
+    "reference" : "ALT_CORE_B_AX_15_U_7516",
+    "name" : "Axiom Scrambler",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Beyond the Gates",
+    "cardType" : "Character",
+    "handCost" : "6",
+    "reserveCost" : "4",
+    "mainEffect" : "When I go to Reserve from the Expedition zone — If there are two or more cards in your Landmarks: [Sabotage].  When a card leaves your Reserve during the Afternoon — []Create a [Brassbug 2/2/2] Robot token in target Expedition.",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "When I go to Reserve from the Expedition zone —",
+      "condition" : "If there are two or more cards in your Landmarks:",
+      "effect" : "[Sabotage].",
+      "triggerId" : 11,
+      "conditionId" : 176,
+      "effectId" : 80
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When a card leaves your Reserve during the Afternoon —",
+      "condition" : null,
+      "effect" : "[]Create a [Brassbug 2/2/2] Robot token in target Expedition.",
+      "triggerId" : 28,
+      "effectId" : 118
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When a card leaves your Reserve during the Afternoon — []Create a [Brassbug 2/2/2] Robot token in target Expedition.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a card leaves your Reserve during the Afternoon —",
+        "condition" : null,
+        "effect" : "[]Create a [Brassbug 2/2/2] Robot token in target Expedition.",
+        "triggerId" : 28,
+        "effectId" : 118
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_BISE_B_BR_53_U_13430",
+    "name" : "Bravos Excavator",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Whispers from the Maze",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "3",
+    "mainEffect" : "When a card goes from your deck or hand to Reserve — []Up to two target Characters in play or in Reserve each gain 1 boost.  When I leave the Expedition zone, if I was [Boosted] — []Target Character in Reserve gains 1 boost.  When I leave the Expedition zone, if I was [Fleeting] — []You may discard target Permanent with Hand Cost {4} or more.",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "When a card goes from your deck or hand to Reserve —",
+      "condition" : null,
+      "effect" : "[]Up to two target Characters in play or in Reserve each gain 1 boost.",
+      "triggerId" : 250,
+      "effectId" : 494
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When I leave the Expedition zone, if I was [Boosted] —",
+      "condition" : null,
+      "effect" : "[]Target Character in Reserve gains 1 boost.",
+      "triggerId" : 526,
+      "effectId" : 541
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When I leave the Expedition zone, if I was [Fleeting] —",
+      "condition" : null,
+      "effect" : "[]You may discard target Permanent with Hand Cost {4} or more.",
+      "triggerId" : 372,
+      "effectId" : 104
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When a card goes from your deck or hand to Reserve — []Up to two target Characters in play or in Reserve each gain 1 boost.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a card goes from your deck or hand to Reserve —",
+        "condition" : null,
+        "effect" : "[]Up to two target Characters in play or in Reserve each gain 1 boost.",
+        "triggerId" : 250,
+        "effectId" : 494
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_BISE_B_LY_56_U_2213",
+    "name" : "Efrén, Puppet Master",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Whispers from the Maze",
+    "cardType" : "Character",
+    "handCost" : "5",
+    "reserveCost" : "3",
+    "mainEffect" : "[][][Scout] {2}.  {J} Roll a die. On a 4+: Draw a card, otherwise [Resupply].  When a card goes from your deck or hand to Reserve — You may pay {1}. If you do: Up to two target Characters in play or in Reserve each gain 1 boost.",
+    "echoEffect" : "{D} : [][Exhausted Resupply].",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "[]",
+      "condition" : null,
+      "effect" : "[][Scout] {2}.",
+      "triggerId" : 23,
+      "effectId" : 454
+    }, {
+      "slot" : "ECHO",
+      "trigger" : "{D} :",
+      "condition" : null,
+      "effect" : "[][Exhausted Resupply].",
+      "triggerId" : 192,
+      "effectId" : 264
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "{J}",
+      "condition" : "Roll a die. On a 4+:",
+      "effect" : "Draw a card, otherwise [Resupply].",
+      "triggerId" : 24,
+      "conditionId" : 177,
+      "effectId" : 399
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When a card goes from your deck or hand to Reserve —",
+      "condition" : "You may pay {1}. If you do:",
+      "effect" : "Up to two target Characters in play or in Reserve each gain 1 boost.",
+      "triggerId" : 250,
+      "conditionId" : 186,
+      "effectId" : 494
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When a card goes from your deck or hand to Reserve — You may pay {1}. If you do: Up to two target Characters in play or in Reserve each gain 1 boost.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a card goes from your deck or hand to Reserve —",
+        "condition" : "You may pay {1}. If you do:",
+        "effect" : "Up to two target Characters in play or in Reserve each gain 1 boost.",
+        "triggerId" : 250,
+        "conditionId" : 186,
+        "effectId" : 494
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_EOLE_B_AX_112_U_1748",
+    "name" : "Frankenstein's Creature",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Roots of Corruption",
+    "cardType" : "Character",
+    "handCost" : "4",
+    "reserveCost" : "3",
+    "mainEffect" : "{H} []Target Permanent you control activates its {j} abilities.  When a card goes from your deck or hand to Reserve — []Up to two target Characters in play or in Reserve each gain 1 boost.",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "{H}",
+      "condition" : null,
+      "effect" : "[]Target Permanent you control activates its {j} abilities.",
+      "triggerId" : 22,
+      "effectId" : 679
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When a card goes from your deck or hand to Reserve —",
+      "condition" : null,
+      "effect" : "[]Up to two target Characters in play or in Reserve each gain 1 boost.",
+      "triggerId" : 250,
+      "effectId" : 494
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When a card goes from your deck or hand to Reserve — []Up to two target Characters in play or in Reserve each gain 1 boost.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a card goes from your deck or hand to Reserve —",
+        "condition" : null,
+        "effect" : "[]Up to two target Characters in play or in Reserve each gain 1 boost.",
+        "triggerId" : 250,
+        "effectId" : 494
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_ALIZE_B_AX_40_U_1838",
+    "name" : "Gibil",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Trial by Frost",
+    "cardType" : "Character",
+    "handCost" : "8",
+    "reserveCost" : "5",
+    "mainEffect" : "When a card leaves your Reserve during the Afternoon — If there are two or more cards in your Landmarks: Create a [Brassbug 2/2/2] Robot token in target Expedition.  {J} If you control a token: You may exhaust target card in Reserve.",
+    "echoEffect" : "{D} : []You may put a card from your hand in Reserve.",
+    "abilities" : [ {
+      "slot" : "ECHO",
+      "trigger" : "{D} :",
+      "condition" : null,
+      "effect" : "[]You may put a card from your hand in Reserve.",
+      "triggerId" : 192,
+      "effectId" : 41
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When a card leaves your Reserve during the Afternoon —",
+      "condition" : "If there are two or more cards in your Landmarks:",
+      "effect" : "Create a [Brassbug 2/2/2] Robot token in target Expedition.",
+      "triggerId" : 28,
+      "conditionId" : 176,
+      "effectId" : 118
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "{J}",
+      "condition" : "If you control a token:",
+      "effect" : "You may exhaust target card in Reserve.",
+      "triggerId" : 24,
+      "conditionId" : 188,
+      "effectId" : 338
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When a card leaves your Reserve during the Afternoon — If there are two or more cards in your Landmarks: Create a [Brassbug 2/2/2] Robot token in target Expedition.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a card leaves your Reserve during the Afternoon —",
+        "condition" : "If there are two or more cards in your Landmarks:",
+        "effect" : "Create a [Brassbug 2/2/2] Robot token in target Expedition.",
+        "triggerId" : 28,
+        "conditionId" : 176,
+        "effectId" : 118
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_EOLE_B_YZ_111_U_3607",
+    "name" : "Grumpy Imp",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Roots of Corruption",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "3",
+    "mainEffect" : "When you put a card from your hand in Reserve — []Up to two target Characters in play or in Reserve each gain 1 boost.  When I leave the Expedition zone — []Create a [Brassbug 2/2/2] Robot token in your Companion Expedition.",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "When you put a card from your hand in Reserve —",
+      "condition" : null,
+      "effect" : "[]Up to two target Characters in play or in Reserve each gain 1 boost.",
+      "triggerId" : 804,
+      "effectId" : 494
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When I leave the Expedition zone —",
+      "condition" : null,
+      "effect" : "[]Create a [Brassbug 2/2/2] Robot token in your Companion Expedition.",
+      "triggerId" : 12,
+      "effectId" : 381
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When you put a card from your hand in Reserve — []Up to two target Characters in play or in Reserve each gain 1 boost.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When you put a card from your hand in Reserve —",
+        "condition" : null,
+        "effect" : "[]Up to two target Characters in play or in Reserve each gain 1 boost.",
+        "triggerId" : 804,
+        "effectId" : 494
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_EOLE_B_YZ_111_U_3016",
+    "name" : "Grumpy Imp",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Roots of Corruption",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "3",
+    "mainEffect" : "When you put a card from your hand in Reserve — []Up to two target Characters in play or in Reserve each gain 1 boost.  When I leave the Expedition zone — If you control two or more Permanents: [Sabotage].",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "When you put a card from your hand in Reserve —",
+      "condition" : null,
+      "effect" : "[]Up to two target Characters in play or in Reserve each gain 1 boost.",
+      "triggerId" : 804,
+      "effectId" : 494
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When I leave the Expedition zone —",
+      "condition" : "If you control two or more Permanents:",
+      "effect" : "[Sabotage].",
+      "triggerId" : 12,
+      "conditionId" : 403,
+      "effectId" : 80
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When you put a card from your hand in Reserve — []Up to two target Characters in play or in Reserve each gain 1 boost.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When you put a card from your hand in Reserve —",
+        "condition" : null,
+        "effect" : "[]Up to two target Characters in play or in Reserve each gain 1 boost.",
+        "triggerId" : 804,
+        "effectId" : 494
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_EOLE_B_YZ_111_U_542",
+    "name" : "Grumpy Imp",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Roots of Corruption",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "3",
+    "mainEffect" : "When you put a card from your hand in Reserve — []Up to two target Characters in play or in Reserve each gain 1 boost.  {J} If you control two or more Permanents: Create an [Aerolith] token in your Landmarks, otherwise [Resupply].",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "When you put a card from your hand in Reserve —",
+      "condition" : null,
+      "effect" : "[]Up to two target Characters in play or in Reserve each gain 1 boost.",
+      "triggerId" : 804,
+      "effectId" : 494
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "{J}",
+      "condition" : "If you control two or more Permanents:",
+      "effect" : "Create an [Aerolith] token in your Landmarks, otherwise [Resupply].",
+      "triggerId" : 24,
+      "conditionId" : 403,
+      "effectId" : 658
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When you put a card from your hand in Reserve — []Up to two target Characters in play or in Reserve each gain 1 boost.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When you put a card from your hand in Reserve —",
+        "condition" : null,
+        "effect" : "[]Up to two target Characters in play or in Reserve each gain 1 boost.",
+        "triggerId" : 804,
+        "effectId" : 494
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_EOLE_B_YZ_112_U_3329",
+    "name" : "Qorgan Exorcist",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Roots of Corruption",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "3",
+    "mainEffect" : "{R} []Create a [Brassbug 2/2/2] Robot token in your other Expedition (the one I'm not in).  When you put a card from your hand in Reserve — []Up to two target Characters in play or in Reserve each gain 1 boost.",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "{R}",
+      "condition" : null,
+      "effect" : "[]Create a [Brassbug 2/2/2] Robot token in your other Expedition (the one I'm not in).",
+      "triggerId" : 1,
+      "effectId" : 380
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When you put a card from your hand in Reserve —",
+      "condition" : null,
+      "effect" : "[]Up to two target Characters in play or in Reserve each gain 1 boost.",
+      "triggerId" : 804,
+      "effectId" : 494
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When you put a card from your hand in Reserve — []Up to two target Characters in play or in Reserve each gain 1 boost.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When you put a card from your hand in Reserve —",
+        "condition" : null,
+        "effect" : "[]Up to two target Characters in play or in Reserve each gain 1 boost.",
+        "triggerId" : 804,
+        "effectId" : 494
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_EOLE_B_AX_122_U_5274",
+    "name" : "Reka Welder",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Roots of Corruption",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "3",
+    "mainEffect" : "[][]You play Permanents for {1} less, down to a minimum of {1}.  When you put a card from your hand in Reserve — []Target Character in play or in Reserve gains 2 boosts.",
+    "echoEffect" : "{D} : []You may target a Character, it gains [Fleeting].",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "[]",
+      "condition" : null,
+      "effect" : "[]You play Permanents for {1} less, down to a minimum of {1}.",
+      "triggerId" : 23,
+      "effectId" : 856
+    }, {
+      "slot" : "ECHO",
+      "trigger" : "{D} :",
+      "condition" : null,
+      "effect" : "[]You may target a Character, it gains [Fleeting].",
+      "triggerId" : 192,
+      "effectId" : 70
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When you put a card from your hand in Reserve —",
+      "condition" : null,
+      "effect" : "[]Target Character in play or in Reserve gains 2 boosts.",
+      "triggerId" : 804,
+      "effectId" : 489
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When you put a card from your hand in Reserve — []Target Character in play or in Reserve gains 2 boosts.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When you put a card from your hand in Reserve —",
+        "condition" : null,
+        "effect" : "[]Target Character in play or in Reserve gains 2 boosts.",
+        "triggerId" : 804,
+        "effectId" : 489
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_COREKS_B_AX_12_U_5540",
+    "name" : "Three Little Pigs",
+    "factionCode" : "AX",
+    "factionName" : "Axiom",
+    "setName" : "Beyond the Gates - KS Edition",
+    "cardType" : "Character",
+    "handCost" : "4",
+    "reserveCost" : "4",
+    "mainEffect" : "When a card leaves your Reserve during the Afternoon — If there are two or more cards in your Landmarks: Create a [Brassbug 2/2/2] Robot token in target Expedition.",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "When a card leaves your Reserve during the Afternoon —",
+      "condition" : "If there are two or more cards in your Landmarks:",
+      "effect" : "Create a [Brassbug 2/2/2] Robot token in target Expedition.",
+      "triggerId" : 28,
+      "conditionId" : 176,
+      "effectId" : 118
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When a card leaves your Reserve during the Afternoon — If there are two or more cards in your Landmarks: Create a [Brassbug 2/2/2] Robot token in target Expedition.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a card leaves your Reserve during the Afternoon —",
+        "condition" : "If there are two or more cards in your Landmarks:",
+        "effect" : "Create a [Brassbug 2/2/2] Robot token in target Expedition.",
+        "triggerId" : 28,
+        "conditionId" : 176,
+        "effectId" : 118
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_ALIZE_B_OR_35_U_10054",
+    "name" : "Dong Da Shen",
+    "factionCode" : "MU",
+    "factionName" : "Muna",
+    "setName" : "Trial by Frost",
+    "cardType" : "Character",
+    "handCost" : "4",
+    "reserveCost" : "3",
+    "mainEffect" : "{R} If your hand is empty: You may exhaust target card in Reserve.  When a card goes from your deck or hand to Reserve — You may pay {1}. If you do: Up to two target Characters each gain 1 boost.",
+    "echoEffect" : "",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "{R}",
+      "condition" : "If your hand is empty:",
+      "effect" : "You may exhaust target card in Reserve.",
+      "triggerId" : 1,
+      "conditionId" : 362,
+      "effectId" : 338
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When a card goes from your deck or hand to Reserve —",
+      "condition" : "You may pay {1}. If you do:",
+      "effect" : "Up to two target Characters each gain 1 boost.",
+      "triggerId" : 250,
+      "conditionId" : 186,
+      "effectId" : 120
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When a card goes from your deck or hand to Reserve — You may pay {1}. If you do: Up to two target Characters each gain 1 boost.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a card goes from your deck or hand to Reserve —",
+        "condition" : "You may pay {1}. If you do:",
+        "effect" : "Up to two target Characters each gain 1 boost.",
+        "triggerId" : 250,
+        "conditionId" : 186,
+        "effectId" : 120
+      }
+    } ],
+    "verdict" : null
+  }, {
+    "reference" : "ALT_BISE_B_OR_50_U_5437",
+    "name" : "Ordis Accountant",
+    "factionCode" : "MU",
+    "factionName" : "Muna",
+    "setName" : "Whispers from the Maze",
+    "cardType" : "Character",
+    "handCost" : "3",
+    "reserveCost" : "4",
+    "mainEffect" : "{R} You may spend 1 counter from a card you control or in your Reserve. If you do: Up to one target Character gains [Asleep]. You may give it 2 boosts.  When a card goes from your deck or hand to Reserve — You may pay {1}. If you do: Target Character in play or in Reserve gains 2 boosts.",
+    "echoEffect" : "{I} At Noon — []I gain 1 boost, up to a max of 2.",
+    "abilities" : [ {
+      "slot" : "MAIN",
+      "trigger" : "{R}",
+      "condition" : "You may spend 1 counter from a card you control or in your Reserve. If you do:",
+      "effect" : "Up to one target Character gains [Asleep]. You may give it 2 boosts.",
+      "triggerId" : 1,
+      "conditionId" : 514,
+      "effectId" : 91
+    }, {
+      "slot" : "ECHO",
+      "trigger" : "{I} At Noon —",
+      "condition" : null,
+      "effect" : "[]I gain 1 boost, up to a max of 2.",
+      "triggerId" : 433,
+      "effectId" : 475
+    }, {
+      "slot" : "MAIN",
+      "trigger" : "When a card goes from your deck or hand to Reserve —",
+      "condition" : "You may pay {1}. If you do:",
+      "effect" : "Target Character in play or in Reserve gains 2 boosts.",
+      "triggerId" : 250,
+      "conditionId" : 186,
+      "effectId" : 489
+    } ],
+    "status" : "FLAGGED",
+    "warnings" : [ {
+      "ruleId" : "r-06f4fb3e",
+      "label" : "Treyst Cycle",
+      "severity" : "HIGH",
+      "category" : "",
+      "reason" : "",
+      "matchedText" : "When a card goes from your deck or hand to Reserve — You may pay {1}. If you do: Target Character in play or in Reserve gains 2 boosts.",
+      "source" : "MAIN",
+      "reviewed" : false,
+      "ability" : {
+        "slot" : "MAIN",
+        "trigger" : "When a card goes from your deck or hand to Reserve —",
+        "condition" : "You may pay {1}. If you do:",
+        "effect" : "Target Character in play or in Reserve gains 2 boosts.",
+        "triggerId" : 250,
+        "conditionId" : 186,
+        "effectId" : 489
+      }
+    } ],
+    "verdict" : null
+  } ],
+  "replacements" : [ {
+    "fromReference" : "ALT_COREKS_B_MU_04_U_2744",
+    "fromName" : "Muna Caregiver",
+    "toReference" : "ALT_COREKS_B_MU_22_U_3986",
+    "toName" : "Hydracaena",
+    "replacedAt" : "2026-11-20T09:23:13.393Z"
+  }, {
+    "fromReference" : "ALT_CORE_B_YZ_05_U_2843",
+    "fromName" : "Moonlight Jellyfish",
+    "toReference" : "ALT_CORE_B_YZ_07_U_1975",
+    "toName" : "Kadigiran Mage-Dancer",
+    "replacedAt" : "2026-11-20T19:10:44.240Z"
+  }, {
+    "fromReference" : "ALT_COREKS_B_YZ_05_U_995",
+    "fromName" : "Moonlight Jellyfish",
+    "toReference" : "ALT_COREKS_B_YZ_18_U_699",
+    "toName" : "Sakarabru",
+    "replacedAt" : "2026-11-20T19:11:14.481Z"
+  }, {
+    "fromReference" : "ALT_CORE_B_YZ_05_U_6792",
+    "fromName" : "Moonlight Jellyfish",
+    "toReference" : "ALT_CORE_B_OR_17_U_6153",
+    "toName" : "Jeanne d'Arc",
+    "replacedAt" : "2026-11-20T19:11:51.289Z"
+  }, {
+    "fromReference" : "ALT_ALIZE_B_AX_44_U_18582",
+    "fromName" : "Lord Kelvin",
+    "toReference" : "ALT_ALIZE_B_YZ_32_U_15296",
+    "toName" : "Moth Larva",
+    "replacedAt" : "2026-11-20T19:12:38.880Z"
+  } ]
+}

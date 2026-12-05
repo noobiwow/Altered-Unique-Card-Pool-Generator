@@ -1,0 +1,249 @@
+{
+  "version" : 1,
+  "rules" : [ {
+    "id" : "r-b9b37753",
+    "label" : "Double Ramp",
+    "reason" : null,
+    "severity" : "MEDIUM",
+    "category" : "Imported",
+    "enabled" : false,
+    "conditions" : [ {
+      "field" : "ABILITY",
+      "mode" : "REGEX",
+      "value" : "",
+      "negate" : false,
+      "ability" : {
+        "scope" : "ANY",
+        "trigger" : null,
+        "condition" : null,
+        "effect" : {
+          "mode" : "FRAGMENTS",
+          "value" : "",
+          "fragments" : [ {
+            "id" : 155,
+            "text" : "Put the top two cards of your deck in your Mana zone (as exhausted Mana Orbs)."
+          } ]
+        }
+      }
+    } ],
+    "factions" : [ "BR" ],
+    "createdFrom" : null,
+    "createdAt" : "2026-11-19T11:56:37.411067Z",
+    "updatedAt" : "2026-11-20T17:21:16.393935Z"
+  }, {
+    "id" : "r-f61859e3",
+    "label" : "Moonlight Jellyfish",
+    "reason" : null,
+    "severity" : "MEDIUM",
+    "category" : "Imported",
+    "enabled" : false,
+    "conditions" : [ {
+      "field" : "NAME",
+      "mode" : "EXACT",
+      "value" : "Moonlight Jellyfish",
+      "negate" : false,
+      "ability" : null
+    } ],
+    "factions" : [ ],
+    "createdFrom" : null,
+    "createdAt" : "2026-11-19T11:56:37.411067Z",
+    "updatedAt" : "2026-11-20T19:12:10.617789Z"
+  }, {
+    "id" : "r-65b0a234",
+    "label" : "Foundry Armorer",
+    "reason" : null,
+    "severity" : "MEDIUM",
+    "category" : "Imported",
+    "enabled" : false,
+    "conditions" : [ {
+      "field" : "NAME",
+      "mode" : "EXACT",
+      "value" : "Foundry Armorer",
+      "negate" : false,
+      "ability" : null
+    } ],
+    "factions" : [ "BR" ],
+    "createdFrom" : null,
+    "createdAt" : "2026-11-19T11:56:37.411067Z",
+    "updatedAt" : "2026-11-20T19:12:29.497654Z"
+  }, {
+    "id" : "r-b4f67833",
+    "label" : "Perma Anchored",
+    "reason" : null,
+    "severity" : "HIGH",
+    "category" : "Imported",
+    "enabled" : false,
+    "conditions" : [ {
+      "field" : "ABILITY",
+      "mode" : "CONTAINS",
+      "value" : "",
+      "negate" : false,
+      "ability" : {
+        "scope" : "ANY",
+        "trigger" : {
+          "mode" : "FRAGMENTS",
+          "value" : "",
+          "fragments" : [ {
+            "id" : 21,
+            "text" : "When another Character joins your Expeditions —"
+          }, {
+            "id" : 13,
+            "text" : "When a Character you control gains 1 or more boosts —"
+          } ]
+        },
+        "condition" : null,
+        "effect" : {
+          "mode" : "FRAGMENTS",
+          "value" : "",
+          "fragments" : [ {
+            "id" : 94,
+            "text" : "You may target a Character with Hand Cost {3} or less other than me, it gains [Anchored]."
+          }, {
+            "id" : 428,
+            "text" : "Target Character with Hand Cost {3} or less gains [Anchored]."
+          }, {
+            "id" : 100,
+            "text" : "Target Character gains [Anchored]."
+          }, {
+            "id" : 744,
+            "text" : "You may target a Character other than me with Base Cost {3} or less, it gains [Anchored]."
+          } ]
+        }
+      }
+    } ],
+    "factions" : [ ],
+    "createdFrom" : null,
+    "createdAt" : "2026-11-19T11:56:37.411067Z",
+    "updatedAt" : "2026-11-20T19:13:10.992296Z"
+  }, {
+    "id" : "r-6d69e9fe",
+    "label" : "Bounce Yzmir",
+    "reason" : null,
+    "severity" : "LOW",
+    "category" : "Imported",
+    "enabled" : false,
+    "conditions" : [ {
+      "field" : "ABILITY",
+      "mode" : "CONTAINS",
+      "value" : "",
+      "negate" : false,
+      "ability" : {
+        "scope" : "ANY",
+        "trigger" : null,
+        "condition" : null,
+        "effect" : {
+          "mode" : "FRAGMENTS",
+          "value" : "",
+          "fragments" : [ {
+            "id" : 61,
+            "text" : "You may return a card other than me from your Reserve to your hand."
+          } ]
+        }
+      }
+    } ],
+    "factions" : [ "YZ" ],
+    "createdFrom" : null,
+    "createdAt" : "2026-11-19T11:56:37.411067Z",
+    "updatedAt" : "2026-11-20T19:23:16.685906Z"
+  }, {
+    "id" : "r-06f4fb3e",
+    "label" : "Treyst Cycle",
+    "reason" : "",
+    "severity" : "HIGH",
+    "category" : "",
+    "enabled" : true,
+    "conditions" : [ {
+      "field" : "ABILITY",
+      "mode" : "CONTAINS",
+      "value" : "",
+      "negate" : false,
+      "ability" : {
+        "scope" : "MAIN",
+        "trigger" : {
+          "mode" : "FRAGMENTS",
+          "value" : null,
+          "fragments" : [ {
+            "id" : 250,
+            "text" : "When a card goes from your deck or hand to Reserve —"
+          }, {
+            "id" : 804,
+            "text" : "When you put a card from your hand in Reserve —"
+          }, {
+            "id" : 28,
+            "text" : "When a card leaves your Reserve during the Afternoon —"
+          } ]
+        },
+        "condition" : null,
+        "effect" : {
+          "mode" : "FRAGMENTS",
+          "value" : null,
+          "fragments" : [ {
+            "id" : 489,
+            "text" : "Target Character in play or in Reserve gains 2 boosts."
+          }, {
+            "id" : 118,
+            "text" : "Create a [Brassbug 2/2/2] Robot token in target Expedition."
+          }, {
+            "id" : 120,
+            "text" : "Up to two target Characters each gain 1 boost."
+          }, {
+            "id" : 494,
+            "text" : "Up to two target Characters in play or in Reserve each gain 1 boost."
+          } ]
+        }
+      }
+    } ],
+    "factions" : [ ],
+    "createdFrom" : "ALT_EOLE_B_AX_122_U_644",
+    "createdAt" : "2026-11-19T18:52:17.467937Z",
+    "updatedAt" : "2026-11-22T17:00:37.543262Z"
+  }, {
+    "id" : "r-13d94893",
+    "label" : "Sam",
+    "reason" : "",
+    "severity" : "MEDIUM",
+    "category" : "",
+    "enabled" : false,
+    "conditions" : [ {
+      "field" : "ABILITY",
+      "mode" : "CONTAINS",
+      "value" : "",
+      "negate" : false,
+      "ability" : {
+        "scope" : "ANY",
+        "trigger" : null,
+        "condition" : null,
+        "effect" : {
+          "mode" : "FRAGMENTS",
+          "value" : "",
+          "fragments" : [ {
+            "id" : 832,
+            "text" : "Draw a card, then discard a card from your hand."
+          } ]
+        }
+      }
+    }, {
+      "field" : "ABILITY",
+      "mode" : "CONTAINS",
+      "value" : "",
+      "negate" : false,
+      "ability" : {
+        "scope" : "ANY",
+        "trigger" : {
+          "mode" : "FRAGMENTS",
+          "value" : "",
+          "fragments" : [ {
+            "id" : 798,
+            "text" : "When you discard a card from your hand —"
+          } ]
+        },
+        "condition" : null,
+        "effect" : null
+      }
+    } ],
+    "factions" : [ "YZ" ],
+    "createdFrom" : null,
+    "createdAt" : "2026-11-20T19:23:10.894314Z",
+    "updatedAt" : "2026-11-22T16:51:12.182082Z"
+  } ]
+}
